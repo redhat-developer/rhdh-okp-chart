@@ -1,0 +1,14 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: rhdh-okp-chart
+  title: RHDH Offline Knowledge Portal chart
+  description: Helm chart for the optional Offline Knowledge Portal integration.
+  annotations:
+    github.com/project-slug: redhat-developer/rhdh-okp-chart
+    backstage.io/source-location: url:https://github.com/redhat-developer/rhdh-okp-chart/
+spec:
+  type: helm-chart
+  lifecycle: production
+  owner: group:default/rhdh-ai
+  system: rhdh-ai-integrations
